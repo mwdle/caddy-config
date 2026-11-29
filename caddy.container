@@ -4,10 +4,10 @@ Pull=never
 ContainerName=caddy
 
 Network=cloudflare-tunnel
-Network=forgejo:alias=jenkins.mwdle.com
+Network=forgejo:alias=jenkins.mikewad.com
 Network=frigate
 Network=glances
-Network=jenkins:alias=git.mwdle.com,alias=vault.mwdle.com
+Network=jenkins:alias=git.mikewad.com,alias=vault.mikewad.com
 Network=nextcloud
 Network=ntfy
 Network=vaultwarden
